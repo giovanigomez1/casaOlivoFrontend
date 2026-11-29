@@ -1,6 +1,6 @@
 import styles from './FeaturedDishes.module.css'
 import { useState, useEffect } from 'react'
-import { getFeaturedDishes } from '../../api/menu.jsx'
+import { getFeaturedDishes } from '../../api/menu.js'
 import { Link } from 'react-router'
 import FeaturedCard from './FeaturedCard.jsx'
 import { CATEGORIES } from '../../constants/menu.js'
