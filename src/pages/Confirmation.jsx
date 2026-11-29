@@ -1,9 +1,9 @@
 import { useLocation, Link } from "react-router"
 import styles from './Confirmation.module.css'
-import EmptyState from "../components/ui/EmptyState"
+import EmptyState from "../components/ui/EmptyState.jsx"
 import { Check, CalendarCheck } from 'lucide-react'
-import { formatLongDate } from "../utils/date"
-import { RESTAURANT } from "../constants/restaurant"
+import { formatLongDate } from "../utils/date.js"
+import { RESTAURANT } from "../constants/restaurant.js"
 
 
 export default function Confirmation() {

@@ -1,12 +1,12 @@
 import styles from './Reservations.module.css'
-import { RESTAURANT } from '../constants/restaurant'
+import { RESTAURANT } from '../constants/restaurant.js'
 import { Clock, Users, TriangleExclamationPoint, Plus, Minus, CalendarOff } from 'lucide-react'
 import { useEffect, useState } from 'react'
-import { getAvailability, createReservation } from '../api/reservations'
-import { getTodayInMexico, formatShortDate } from '../utils/date'
-import Spinner from '../components/ui/Spinner'
-import ErrorMessage from '../components/ui/ErrorMessage'
-import EmptyState from '../components/ui/EmptyState'
+import { getAvailability, createReservation } from '../api/reservations.js'
+import { getTodayInMexico, formatShortDate } from '../utils/date.js'
+import Spinner from '../components/ui/Spinner.jsx'
+import ErrorMessage from '../components/ui/ErrorMessage.jsx'
+import EmptyState from '../components/ui/EmptyState.jsx'
 import { useNavigate } from 'react-router'
 
 const MAX_REQUEST_LENGTH = 300

@@ -1,4 +1,4 @@
-import MenuItem from "./MenuItem"
+import MenuItem from "./MenuItem.jsx"
 import styles from './MenuCategory.module.css'
 
 export default function MenuCategory({ id, title, items }) {

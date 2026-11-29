@@ -1,16 +1,16 @@
 import { BrowserRouter, Routes, Route } from "react-router"
-import Layout from './components/layout/Layout'
-import Home from './pages/Home'
-import Menu from './pages/Menu'
-import Reservations from './pages/Reservations'
-import Confirmation from './pages/Confirmation'
-import AdminLogin from './pages/AdminLogin'
-import AdminDashboard from './pages/AdminDashboard'
-import NotFound from './pages/NotFound'
-import ScrollTop from "./components/layout/ScrollTop"
-import AdminRoot from "./components/layout/AdminRoot"
-import ProtectedRoute from "./components/layout/ProtectedRoute"
-import AdminLayout from "./components/layout/AdminLayout"
+import Layout from './components/layout/Layout.jsx'
+import Home from './pages/Home.jsx'
+import Menu from './pages/Menu.jsx'
+import Reservations from './pages/Reservations.jsx'
+import Confirmation from './pages/Confirmation.jsx'
+import AdminLogin from './pages/AdminLogin.jsx'
+import AdminDashboard from './pages/AdminDashboard.jsx'
+import NotFound from './pages/NotFound.jsx'
+import ScrollTop from "./components/layout/ScrollTop.jsx"
+import AdminRoot from "./components/layout/AdminRoot.jsx"
+import ProtectedRoute from "./components/layout/ProtectedRoute.jsx"
+import AdminLayout from "./components/layout/AdminLayout.jsx"
 
 export default function App() {
   return (

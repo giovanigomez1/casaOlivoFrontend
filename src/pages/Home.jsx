@@ -1,10 +1,10 @@
-import Hero from '../components/home/Hero'
-import OurStory from '../components/home/OurStory'
-import FeaturedDishes from '../components/home/FeaturedDishes'
-import VisitUs from '../components/home/VisitUs'
+import Hero from '../components/home/Hero.jsx'
+import OurStory from '../components/home/OurStory.jsx'
+import FeaturedDishes from '../components/home/FeaturedDishes.jsx'
+import VisitUs from '../components/home/VisitUs.jsx'
 import { useLocation } from 'react-router'
 import { useEffect } from 'react'
-import ReservationCTA from '../components/ui/ReservationCTA'
+import ReservationCTA from '../components/ui/ReservationCTA.jsx'
 
 
 export default function Home() {

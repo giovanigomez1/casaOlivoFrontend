@@ -1,7 +1,7 @@
 import styles from './ReservationsTable.module.css'
-import StatusBadge from './StatusBadge'
-import { formatShortDate } from '../../utils/date'
-import CancelButton from './CancelButton'
+import StatusBadge from './StatusBadge.jsx'
+import { formatShortDate } from '../../utils/date.js'
+import CancelButton from './CancelButton.jsx'
 
 export default function ReservationsTable({ reservations, showDate, canCancel, cancellingId, onCancel }) {
   return (

@@ -1,5 +1,5 @@
 import { Outlet } from "react-router";
-import { AuthProvider } from "../../context/AuthProvider";
+import { AuthProvider } from "../../context/AuthProvider.jsx";
 
 export default function AdminRoot() {
   return (

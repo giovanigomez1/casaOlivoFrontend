@@ -1,4 +1,4 @@
-import { apiFetch } from "./client";
+import { apiFetch } from "./client.js";
 
 export async function login(identifier, password) {
   const data = identifier.includes('@') ?

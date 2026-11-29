@@ -1,13 +1,13 @@
-import { getMenu } from "../api/menu"
+import { getMenu } from "../api/menu.js"
 import { useState, useEffect } from "react"
 import style from './Menu.module.css'
-import MenuCategory from "../components/menu/MenuCategory"
-import ReservationCTA from "../components/ui/ReservationCTA"
-import ErrorMessage from "../components/ui/ErrorMessage"
-import Spinner from "../components/ui/Spinner"
+import MenuCategory from "../components/menu/MenuCategory.jsx"
+import ReservationCTA from "../components/ui/ReservationCTA.jsx"
+import ErrorMessage from "../components/ui/ErrorMessage.jsx"
+import Spinner from "../components/ui/Spinner.jsx"
 import { UtensilsCrossed } from 'lucide-react'
-import EmptyState from "../components/ui/EmptyState"
-import { CATEGORIES } from "../constants/menu"
+import EmptyState from "../components/ui/EmptyState.jsx"
+import { CATEGORIES } from "../constants/menu.js"
 
 
 export default function Menu() {

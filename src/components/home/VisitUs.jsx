@@ -1,5 +1,5 @@
 import styles from './VisitUs.module.css'
-import { RESTAURANT } from '../../constants/restaurant'
+import { RESTAURANT } from '../../constants/restaurant.js'
 import RestaurantMap from './RestaurantMap'
 
 

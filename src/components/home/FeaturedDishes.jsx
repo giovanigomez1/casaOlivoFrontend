@@ -1,10 +1,10 @@
 import styles from './FeaturedDishes.module.css'
 import { useState, useEffect } from 'react'
-import { getFeaturedDishes } from '../../api/menu'
+import { getFeaturedDishes } from '../../api/menu.jsx'
 import { Link } from 'react-router'
-import FeaturedCard from './FeaturedCard'
-import { CATEGORIES } from '../../constants/menu'
-import Spinner from "../../components/ui/Spinner"
+import FeaturedCard from './FeaturedCard.jsx'
+import { CATEGORIES } from '../../constants/menu.js'
+import Spinner from "../../components/ui/Spinner.jsx"
 
 export default function FeaturedDishes() {
 

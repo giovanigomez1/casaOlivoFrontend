@@ -1,11 +1,11 @@
-import { useAuth } from "../hooks/useAuth"
+import { useAuth } from "../hooks/useAuth.js"
 import { Navigate, useNavigate, useLocation, Link } from "react-router"
 import styles from './AdminLogin.module.css'
-import Logo from "../components/ui/Logo"
+import Logo from "../components/ui/Logo.jsx"
 import { useState } from "react"
 import { CircleExclamationPoint } from 'lucide-react'
-import Spinner from "../components/ui/Spinner"
-import FullPageSpinner from "../components/ui/FullPageSpinner"
+import Spinner from "../components/ui/Spinner.jsx"
+import FullPageSpinner from "../components/ui/FullPageSpinner.jsx"
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const DEMO_IDENTIFIER = import.meta.env.VITE_DEMO_IDENTIFIER

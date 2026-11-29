@@ -1,7 +1,7 @@
-import { useAuth } from '../../hooks/useAuth'
+import { useAuth } from '../../hooks/useAuth.js'
 import styles from './AdminLayout.module.css'
 import { Outlet, Link, NavLink } from "react-router"
-import Logo from "../ui/Logo"
+import Logo from "../ui/Logo.jsx"
 import { Calendar, ExternalLink, LogOut } from 'lucide-react'
 
 const ROLE_LABELS = { admin: 'Administrador', clerk: 'Recepción', demo: 'Demo' }

@@ -1,14 +1,14 @@
-import { useAuth } from "../hooks/useAuth"
-import { cancelReservation, getReservations } from "../api/reservations"
+import { useAuth } from "../hooks/useAuth.js"
+import { cancelReservation, getReservations } from "../api/reservations.js"
 import { useEffect, useState } from "react"
-import { getTodayInMexico, addDays, formatFullDate, formatShortDate } from "../utils/date"
+import { getTodayInMexico, addDays, formatFullDate, formatShortDate } from "../utils/date.js"
 import styles from './AdminDashboard.module.css'
-import ErrorMessage from "../components/ui/ErrorMessage"
-import Spinner from "../components/ui/Spinner"
-import ReservationsList from "../components/admin/ReservationsList"
-import ReservationsTable from "../components/admin/ReservationsTable"
+import ErrorMessage from "../components/ui/ErrorMessage.jsx"
+import Spinner from "../components/ui/Spinner.jsx"
+import ReservationsList from "../components/admin/ReservationsList.jsx"
+import ReservationsTable from "../components/admin/ReservationsTable.jsx"
 import { CalendarX, SearchX } from 'lucide-react'
-import EmptyState from "../components/ui/EmptyState"
+import EmptyState from "../components/ui/EmptyState.jsx"
 
 
 const RANGES = {

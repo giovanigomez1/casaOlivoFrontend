@@ -1,4 +1,4 @@
-import { STATUS_LABELS } from "../../constants/reservations"
+import { STATUS_LABELS } from "../../constants/reservations.js"
 import styles from './StatusBadge.module.css'
 
 export default function StatusBadge({ status }) {

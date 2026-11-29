@@ -1,4 +1,4 @@
-import { apiFetch } from "./client";
+import { apiFetch } from "./client.js";
 
 export async function getAvailability(date, guests) {
   const params = new URLSearchParams({ date, guests });

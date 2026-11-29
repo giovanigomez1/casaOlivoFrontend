@@ -1,6 +1,6 @@
 import styles from './ErrorMessage.module.css'
 import { WifiOff, RotateCw } from 'lucide-react'
-import { RESTAURANT } from '../../constants/restaurant'
+import { RESTAURANT } from '../../constants/restaurant.js'
 
 
 

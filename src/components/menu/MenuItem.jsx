@@ -1,5 +1,5 @@
 import styles from './MenuItem.module.css'
-import { formatPrice } from '../../utils/format'
+import { formatPrice } from '../../utils/format.js'
 
 
 export default function MenuItem({ item }) {

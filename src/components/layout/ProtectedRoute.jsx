@@ -1,7 +1,7 @@
-import { useAuth } from "../../hooks/useAuth"
+import { useAuth } from "../../hooks/useAuth.js"
 import { Outlet, useLocation, Navigate } from "react-router"
-import Spinner from "../ui/Spinner"
-import FullPageSpinner from "../ui/FullPageSpinner"
+import Spinner from "../ui/Spinner.jsx"
+import FullPageSpinner from "../ui/FullPageSpinner.jsx"
 
 export default function ProtectedRoute() {
   const { status } = useAuth()

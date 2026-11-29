@@ -1,9 +1,9 @@
 import { NavLink, Link } from "react-router"
-import Logo from "../ui/Logo"
+import Logo from "../ui/Logo.jsx"
 import styles from './Navbar.module.css'
 import { useState, useEffect } from "react"
 import { Menu, X, Clock, Phone, ChevronRight } from 'lucide-react'
-import { RESTAURANT } from '../../constants/restaurant'
+import { RESTAURANT } from '../../constants/restaurant.js'
 
 export default function Navbar() {
 
