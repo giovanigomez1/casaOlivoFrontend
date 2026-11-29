@@ -43,6 +43,10 @@
       justify-content: space-between;
       padding-bottom: 1rem;
     }
+
+    & a:hover {
+      color: var(--color-terracotta-dark);
+    }
   }
 }
 
@@ -60,7 +64,6 @@
   transition: transform .25s ease, visibility .25s ease;
   position: fixed;
   visibility: hidden;
-
 }
 
 .open {
@@ -82,7 +85,6 @@
   width: 100%;
   justify-content: center;
   margin-top: 2rem;
-
 }
 
 .cta:hover {
