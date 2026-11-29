@@ -199,3 +199,11 @@
   background-color: var(--color-terracotta-light);
   color: var(--color-terracotta-dark);
 }
+
+.demoNotice {
+  background-color: var(--color-olive-pale);
+  font-size: 1.4rem;
+  border-radius: var(--radius-input);
+  padding: 1.2rem 1.6rem;
+  color: var(--color-olive);
+}

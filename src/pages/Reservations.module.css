@@ -53,6 +53,7 @@
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     grid-area: form;
     grid-template-areas:
+      "notice notice"
       "name name"
       "email email"
       "phone phone"
@@ -291,6 +292,7 @@
 
     .form {
       grid-template-areas:
+        "notice notice"
         "name email"
         "phone guests"
         "date date"
@@ -324,6 +326,15 @@
   }
 }
 
+
+.demoNotice {
+  background-color: var(--color-olive-pale);
+  font-size: 1.4rem;
+  border-radius: var(--radius-input);
+  padding: 1.2rem 1.6rem;
+  color: var(--color-olive);
+  grid-area: notice;
+}
 
 @media (min-width: 75em) {
   .reservations {

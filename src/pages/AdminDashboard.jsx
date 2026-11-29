@@ -36,7 +36,7 @@ export default function AdminDashboard() {
   const [search, setSearch] = useState('')
   const { user, expireSession } = useAuth()
 
-  const canCancel = user.role === 'admin'
+  const canCancel = ['admin', 'demo'].includes(user.role)
   const [cancellingId, setCancellingId] = useState(null)
   const [actionMessage, setActionMessage] = useState(null)
 
@@ -109,6 +109,12 @@ export default function AdminDashboard() {
   return (
     <div className={styles.page}>
       <title>Panel · Casa Olivo</title>
+      {user.role === 'demo' && (
+        <p role="note" className={styles.demoNotice}>
+          Estás usando la <strong>cuenta demo</strong>. Puedes explorar y cancelar reservaciones; los datos se reinician cada día.
+        </p>
+      )}
+
       <header className={styles.header}>
         <div className={styles.title}>
           <h1>Reservaciones</h1>

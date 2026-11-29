@@ -4,7 +4,7 @@ import { Outlet, Link, NavLink } from "react-router"
 import Logo from "../ui/Logo"
 import { Calendar, ExternalLink, LogOut } from 'lucide-react'
 
-const ROLE_LABELS = { admin: 'Administrador', clerk: 'Recepción' }
+const ROLE_LABELS = { admin: 'Administrador', clerk: 'Recepción', demo: 'Demo' }
 
 export default function AdminLayout() {
   const { user, logout } = useAuth()

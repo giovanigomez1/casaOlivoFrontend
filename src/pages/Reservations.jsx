@@ -122,6 +122,9 @@ export default function Reservations() {
         </div>
       </div>
       <form className={styles.form} noValidate onSubmit={handleSubmit}>
+        <p className={styles.demoNotice} role="note">
+          Sitio de demostración: usa datos ficticios. Las reservaciones se borran cada día.
+        </p>
         <div className={`${styles.element} ${styles.name}`}>
           <label htmlFor="name">Nombre completo</label>
           <input
